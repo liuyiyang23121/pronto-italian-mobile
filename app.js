@@ -13,6 +13,11 @@ const sharedAudio=new Audio();
 sharedAudio.preload='auto';
 sharedAudio.playsInline=true;
 sharedAudio.setAttribute('playsinline','');
+sharedAudio.setAttribute('webkit-playsinline','');
+sharedAudio.controls=false;
+sharedAudio.style.cssText='position:absolute;width:0;height:0;opacity:0;pointer-events:none';
+if(document.body)document.body.appendChild(sharedAudio);
+else document.addEventListener('DOMContentLoaded',()=>document.body.appendChild(sharedAudio));
 const normAudioKey=t=>String(t||'').trim().toLocaleLowerCase('it').replace(/[’‘]/g,"'");
 function clearAudioBtn(){if(activeAudioBtn){activeAudioBtn.classList.remove('is-playing');activeAudioBtn=null}}
 sharedAudio.addEventListener('playing',()=>{$('speech-notice').hidden=true});
@@ -57,16 +62,16 @@ function speakItalian(text,automatic=false,btn=null){
     if(btn){activeAudioBtn=btn;btn.classList.add('is-playing')}
     sharedAudio.src=mp3;
     sharedAudio.playbackRate=1.0;
-    try{sharedAudio.currentTime=0}catch{}
+    try{sharedAudio.load()}catch{}
     const p=sharedAudio.play();
     if(p&&typeof p.catch==='function'){
       p.catch(err=>{
         clearAudioBtn();
-        if(err&&err.name==='NotAllowedError'){
-          if(automatic){$('speech-notice').textContent='点一下任意喇叭按钮后，即可自动播放语音。';$('speech-notice').hidden=false}
-          else speakWithTTS(clean,false);
-        }else if(!automatic){
-          speakWithTTS(clean,false);
+        if(automatic)return;
+        const notice=$('speech-notice');
+        if(notice){
+          notice.textContent='这段发音没有播出来。请确认手机没有静音，并再点一次喇叭。';
+          notice.hidden=false;
         }
       });
     }

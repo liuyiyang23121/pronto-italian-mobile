@@ -10,6 +10,10 @@ const ReadingPractice=(()=>{
   rdAudio.preload='metadata';
   rdAudio.playsInline=true;
   rdAudio.setAttribute('playsinline','');
+  rdAudio.setAttribute('webkit-playsinline','');
+  rdAudio.style.cssText='position:absolute;width:0;height:0;opacity:0;pointer-events:none';
+  if(document.body)document.body.appendChild(rdAudio);
+  else document.addEventListener('DOMContentLoaded',()=>document.body.appendChild(rdAudio));
 
   const unitData=u=>READING.find(r=>r.unit===u)||{unit:u,theme:'',textbookRef:'',key:[],texts:[]};
   const rec=(state,id)=>(state.reading||{})[id]||{read:false,quiz:{}};

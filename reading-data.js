@@ -46,7 +46,7 @@ const READING = [
         "zh": "科莫湖畔的偶遇",
         "kind": "课本场景",
         "level": "A1",
-        "audio": "audio/r/u1-lago.mp3",
+        "audio": "audio/r/u1-lago.m4a",
         "s": [
           [
             "Ciao! Scusa, dov'è il bar La Vignetta?",
@@ -219,7 +219,7 @@ const READING = [
         "zh": "大学里的新朋友",
         "kind": "单元综合短文",
         "level": "A1",
-        "audio": "audio/r/u1-amici.mp3",
+        "audio": "audio/r/u1-amici.m4a",
         "s": [
           [
             "Ciao a tutti! Mi chiamo Lin e ho ventitré anni.",
@@ -427,7 +427,7 @@ const READING = [
         "zh": "开学第一天的课堂提问",
         "kind": "课本场景",
         "level": "A1",
-        "audio": "audio/r/u2-classe.mp3",
+        "audio": "audio/r/u2-classe.m4a",
         "s": [
           [
             "Buongiorno ragazzi! Quanti studenti siamo oggi in aula?",
@@ -598,7 +598,7 @@ const READING = [
         "zh": "米兰日常里的名词与冠词",
         "kind": "单元综合短文",
         "level": "A1",
-        "audio": "audio/r/u2-zaino.mp3",
+        "audio": "audio/r/u2-zaino.m4a",
         "s": [
           [
             "Ogni mattina apro la finestra e guardo l'orologio sulla parete.",
@@ -799,7 +799,7 @@ const READING = [
         "zh": "莱莱在科莫与米兰之间的一天",
         "kind": "课本场景",
         "level": "A1",
-        "audio": "audio/r/u3-lele.mp3",
+        "audio": "audio/r/u3-lele.m4a",
         "s": [
           [
             "Lele abita a Como, ma dal lunedì al venerdì lavora a Milano.",
@@ -957,7 +957,7 @@ const READING = [
         "zh": "每天练习说意大利语",
         "kind": "单元综合短文",
         "level": "A1",
-        "audio": "audio/r/u3-imparare.mp3",
+        "audio": "audio/r/u3-imparare.m4a",
         "s": [
           [
             "Ogni martedì e giovedì mattina vado a studiare in biblioteca.",
@@ -1145,7 +1145,7 @@ const READING = [
         "zh": "在服装店：多漂亮的衣服！",
         "kind": "课本场景",
         "level": "A1",
-        "audio": "audio/r/u4-negozio.mp3",
+        "audio": "audio/r/u4-negozio.m4a",
         "s": [
           [
             "Buongiorno! Posso aiutarla?",
@@ -1305,7 +1305,7 @@ const READING = [
         "zh": "我们的教授与新教室",
         "kind": "单元综合短文",
         "level": "A1",
-        "audio": "audio/r/u4-aula.mp3",
+        "audio": "audio/r/u4-aula.m4a",
         "s": [
           [
             "Il nostro professore di filosofia è giovane, alto e molto intelligente.",
@@ -1504,7 +1504,7 @@ const READING = [
         "zh": "你的城市：米兰还是博洛尼亚？",
         "kind": "课本场景",
         "level": "A2",
-        "audio": "audio/r/u5-citta.mp3",
+        "audio": "audio/r/u5-citta.m4a",
         "s": [
           [
             "In Italia ogni città ha il suo carattere speciale.",
@@ -1663,7 +1663,7 @@ const READING = [
         "zh": "跑遍全城办事情的一天",
         "kind": "单元综合短文",
         "level": "A2",
-        "audio": "audio/r/u5-giornata.mp3",
+        "audio": "audio/r/u5-giornata.m4a",
         "s": [
           [
             "Oggi ho mille cose da fare in città, ma parto presto da casa.",
@@ -1859,7 +1859,7 @@ const READING = [
         "zh": "和朋友在咖啡馆吃早餐",
         "kind": "课本场景",
         "level": "A1",
-        "audio": "audio/r/u6-bar.mp3",
+        "audio": "audio/r/u6-bar.m4a",
         "s": [
           [
             "«Ciao Caroline! Anche tu qui?» chiede Marco entrando al bar.",
@@ -2019,7 +2019,7 @@ const READING = [
         "zh": "一起吃晚饭：不同口味与想家",
         "kind": "单元综合短文",
         "level": "A2",
-        "audio": "audio/r/u6-cena.mp3",
+        "audio": "audio/r/u6-cena.m4a",
         "s": [
           [
             "Stasera prepariamo la cena a casa e apparecchiamo la tavola con cura.",
@@ -2215,7 +2215,7 @@ const READING = [
         "zh": "去 Esselunga 超市大采购",
         "kind": "课本场景",
         "level": "A2",
-        "audio": "audio/r/u7-supermercato.mp3",
+        "audio": "audio/r/u7-supermercato.m4a",
         "s": [
           [
             "Il sabato mattina vado di solito all'ipermercato Esselunga con la mia amica.",
@@ -2370,7 +2370,7 @@ const READING = [
         "zh": "逛一逛我家附近的各种小店",
         "kind": "单元综合短文",
         "level": "A2",
-        "audio": "audio/r/u7-negozi.mp3",
+        "audio": "audio/r/u7-negozi.m4a",
         "s": [
           [
             "Nel mio quartiere ci sono tanti piccoli negozi: ecco i miei preferiti.",
@@ -2558,7 +2558,7 @@ const READING = [
         "zh": "在火车站：您能帮我一下吗？",
         "kind": "课本场景",
         "level": "A1",
-        "audio": "audio/r/u8-stazione.mp3",
+        "audio": "audio/r/u8-stazione.m4a",
         "s": [
           [
             "«Scusi! Mi dispiace tanto!» dice Elisa dopo un piccolo scontro in stazione.",
@@ -2718,7 +2718,7 @@ const READING = [
         "zh": "这个周末我们能做什么？",
         "kind": "单元综合短文",
         "level": "A2",
-        "audio": "audio/r/u8-weekend.mp3",
+        "audio": "audio/r/u8-weekend.m4a",
         "s": [
           [
             "«Ragazzi, che cosa vogliamo fare sabato?» chiede Marco ai suoi amici.",
@@ -2895,7 +2895,7 @@ const READING = [
         "zh": "请问，怎么去市中心？",
         "kind": "课本场景",
         "level": "A2",
-        "audio": "audio/r/u9-strada.mp3",
+        "audio": "audio/r/u9-strada.m4a",
         "s": [
           [
             "«Scusi signore, credo di essermi perso! Mi può dire come arrivare al Duomo?»",
@@ -3053,7 +3053,7 @@ const READING = [
         "zh": "乘火车与飞机去旅行",
         "kind": "单元综合短文",
         "level": "A2",
-        "audio": "audio/r/u9-viaggio.mp3",
+        "audio": "audio/r/u9-viaggio.m4a",
         "s": [
           [
             "Domani parto per un breve viaggio in Sicilia e sono molto emozionata.",
@@ -3233,7 +3233,7 @@ const READING = [
         "zh": "莱莱的两层小楼",
         "kind": "课本场景",
         "level": "A2",
-        "audio": "audio/r/u10-casa.mp3",
+        "audio": "audio/r/u10-casa.m4a",
         "s": [
           [
             "«Lele, com'è fatta la tua casa?» chiede Elisa con curiosità.",
@@ -3379,7 +3379,7 @@ const READING = [
         "zh": "几点了？从早七点到晚十一点的家",
         "kind": "单元综合短文",
         "level": "A2",
-        "audio": "audio/r/u10-orologio.mp3",
+        "audio": "audio/r/u10-orologio.m4a",
         "s": [
           [
             "La mia giornata in casa segue sempre l'orologio con precisione.",
@@ -3560,7 +3560,7 @@ const READING = [
         "zh": "在科莫住酒店",
         "kind": "课本场景",
         "level": "A1",
-        "audio": "audio/r/u11-hotel.mp3",
+        "audio": "audio/r/u11-hotel.m4a",
         "s": [
           [
             "«Buonasera! C'è una camera libera per questa notte?» chiede Sara alla reception.",
@@ -3710,7 +3710,7 @@ const READING = [
         "zh": "不好意思，房间里有点小问题！",
         "kind": "单元综合短文",
         "level": "A2",
-        "audio": "audio/r/u11-problemi.mp3",
+        "audio": "audio/r/u11-problemi.m4a",
         "s": [
           [
             "Dopo il check-in apro la valigia, ma noto subito alcuni piccoli problemi in camera.",
@@ -3890,7 +3890,7 @@ const READING = [
         "zh": "我的典型一天：反身动词与频率",
         "kind": "课本场景",
         "level": "A2",
-        "audio": "audio/r/u12-giornata.mp3",
+        "audio": "audio/r/u12-giornata.m4a",
         "s": [
           [
             "Durante la settimana la mia routine è quasi sempre molto regolare.",
@@ -4030,7 +4030,7 @@ const READING = [
         "zh": "运动、音乐与空闲爱好",
         "kind": "单元综合短文",
         "level": "A2",
-        "audio": "audio/r/u12-sport.mp3",
+        "audio": "audio/r/u12-sport.m4a",
         "s": [
           [
             "Quando non studiamo, io e i miei amici abbiamo tantissimi hobby diversi.",
@@ -4211,7 +4211,7 @@ const READING = [
         "zh": "你今天做了什么？博洛尼亚的毕业派对！",
         "kind": "课本场景",
         "level": "A2",
-        "audio": "audio/r/u13-bologna.mp3",
+        "audio": "audio/r/u13-bologna.m4a",
         "s": [
           [
             "«Ciao Lorenzo! Ti sei laureato oggi? Com'è andata?» chiede l'intervistatore in Piazza Verdi.",
@@ -4361,7 +4361,7 @@ const READING = [
         "zh": "一个有雨、有书、有老友的周末",
         "kind": "单元综合短文",
         "level": "A2",
-        "audio": "audio/r/u13-weekend.mp3",
+        "audio": "audio/r/u13-weekend.m4a",
         "s": [
           [
             "Ieri mattina mi sono svegliata tardi perché durante la notte ho dormito benissimo.",
@@ -4537,7 +4537,7 @@ const READING = [
         "zh": "我明年的计划与展望",
         "kind": "课本场景",
         "level": "A2",
-        "audio": "audio/r/u14-progetti.mp3",
+        "audio": "audio/r/u14-progetti.m4a",
         "s": [
           [
             "Tra pochi mesi comincerà un nuovo anno e ho già tanti progetti chiari.",
@@ -4673,7 +4673,7 @@ const READING = [
         "zh": "明天与后天：一份完美计划",
         "kind": "单元综合短文",
         "level": "A2",
-        "audio": "audio/r/u14-domani.mp3",
+        "audio": "audio/r/u14-domani.m4a",
         "s": [
           [
             "«Marco, che cosa farai domani e dopodomani?» chiede Sara al telefono.",
@@ -4838,7 +4838,7 @@ const READING = [
         "zh": "意大利的四季与传统节日",
         "kind": "课本场景",
         "level": "A2",
-        "audio": "audio/r/u15-feste.mp3",
+        "audio": "audio/r/u15-feste.m4a",
         "s": [
           [
             "In Italia ogni stagione porta un clima diverso e tante feste tradizionali.",
@@ -4973,7 +4973,7 @@ const READING = [
         "zh": "米兰这周的天气预报",
         "kind": "单元综合短文",
         "level": "A2",
-        "audio": "audio/r/u15-meteo.mp3",
+        "audio": "audio/r/u15-meteo.m4a",
         "s": [
           [
             "Questa settimana il meteo a Milano cambia quasi ogni giorno!",
@@ -5138,7 +5138,7 @@ const READING = [
         "zh": "锡拉库萨的大家庭婚礼",
         "kind": "课本场景",
         "level": "A2",
-        "audio": "audio/r/u16-famiglia.mp3",
+        "audio": "audio/r/u16-famiglia.m4a",
         "s": [
           [
             "La settimana scorsa tutta la mia famiglia si è riunita a Siracusa per il matrimonio di mio cugino Marco.",
@@ -5273,7 +5273,7 @@ const READING = [
         "zh": "亲爱的朋友，我从米兰给你写信！",
         "kind": "单元综合短文",
         "level": "A2",
-        "audio": "audio/r/u16-lettera.mp3",
+        "audio": "audio/r/u16-lettera.m4a",
         "s": [
           [
             "Cara Anna, ciao! Come stai? E tu, come hai passato queste ultime settimane?",
@@ -5453,7 +5453,7 @@ const READING = [
         "zh": "海外求学：挑战、进步与新发现",
         "kind": "课本场景",
         "level": "A2",
-        "audio": "audio/r/u17-estero.mp3",
+        "audio": "audio/r/u17-estero.m4a",
         "s": [
           [
             "Vivere e frequentare una facoltà all'estero è un percorso affascinante, ma non sempre facile.",
@@ -5599,7 +5599,7 @@ const READING = [
         "zh": "一个匆忙却结局美好的早晨",
         "kind": "单元综合短文",
         "level": "A2",
-        "audio": "audio/r/u17-fretta.mp3",
+        "audio": "audio/r/u17-fretta.m4a",
         "s": [
           [
             "Stamattina mi sono svegliato ancora assonnato e ho notato subito che era già tardi!",
